@@ -13,13 +13,22 @@
 
 ## Скачать последнюю версию
 
-Все актуальные файлы всегда доступны на странице релиза:
-[Перейти к загрузке OpenGravity v1.1.0](https://github.com/TheFactChain/opengravity-releases/releases/latest)
+Все актуальные файлы всегда доступны на странице релиза и на зеркале загрузки:
+- [Скачать на GitHub Releases (v1.1.0)](https://github.com/TheFactChain/opengravity-releases/releases/latest)
+- [Быстрая страница загрузки OpenGravity](https://shop.polove.ru/aag/get)
 
 | Платформа | Что скачать | Требования |
 | --- | --- | --- |
 | **Windows** | `OpenGravity-1.1.0-windows-x64.exe` | Windows 10 / 11 (64-bit), установка не требуется |
 | **macOS** | `OpenGravity-1.1.0-macos-universal.dmg` | macOS 13+ (Apple Silicon и Intel) |
+
+---
+
+## Где получить ключ
+
+- **Общий ключ (290 ₽ / 30 дней)** — быстрый старт сразу после запуска: [получить в @FactChainStore_bot](https://t.me/FactChainStore_bot?start=buy_antigravity-key__github)
+- **Личный IP + ключ с выбором страны** — выделенный адрес без соседей и лишних капч: [оформить в @FactChainStore_bot](https://t.me/FactChainStore_bot?start=buy_proxy-isp__github) или на сайте [shop.polove.ru](https://shop.polove.ru)
+- **Поддержка и вопросы:** [@FactChainStore_bot](https://t.me/FactChainStore_bot?start=ask__github) или [@benbadben](https://t.me/benbadben)
 
 ---
 
